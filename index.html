@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تطبيق حب ورومانسية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- قلوب في الزوايا -->
+
+<div class="heart top-left">A❤️</div>
+<div class="heart top-right">R❤️</div>
+<div class="heart bottom-left">A❤️</div>
+<div class="heart bottom-right">R❤️</div>
+
+<!-- فقاعات الحب -->
+
+<div id="bubblesContainer"></div>
+
+<!-- المرحلة 1: تسجيل الدخول -->
+
+<div id="loginPage">
+    <h2>تسجيل الدخول</h2>
+    <input type="text" id="passwordInput" placeholder="اكتب الكلمة السرية هنا">
+    <button id="loginBtn">دخول</button>
+    <p id="loginMessage"></p>
+</div>
+
+<!-- المرحلة 2: اختيار الحرف -->
+
+<div id="welcomePage" style="display:none;">
+    <h2>أهلًا بك حبيبي!</h2>
+    <p>اضغط على أجمل حرف في العالم</p>
+    <button class="letterBtn" data-letter="ر">ر</button>
+    <button class="letterBtn" data-letter="ن">ن</button>
+    <button class="letterBtn" data-letter="ي">ي</button>
+    <p id="letterMessage"></p>
+</div>
+
+<!-- المرحلة 3: لعبة السيارات -->
+
+<div id="carGamePage" style="display:none;">
+    <h2>لعبة السيارات</h2>
+    <div id="road">
+        <div id="car">🚗</div>
+    </div>
+    <button id="moveCarBtn">تقدم</button>
+</div>
+
+<!-- المرحلة 3.5: اختيار مفاجأة -->
+
+<div id="surprisePage" style="display:none;">
+    <h2>مرحلة مفاجأة!</h2>
+    <p>اضغط على أي زر لتكشف المفاجأة:</p>
+    <button class="surpriseBtn">💖</button>
+    <button class="surpriseBtn">✨</button>
+    <button class="surpriseBtn">🌹</button>
+    <p id="surpriseMessage"></p>
+</div>
+
+<!-- المرحلة 4: السؤال -->
+
+<div id="questionPage" style="display:none;">
+    <h2>سؤال تفاعلي</h2>
+    <p>كم شهر ميلادي؟</p>
+    <button class="monthBtn" data-month="2">2</button>
+    <button class="monthBtn" data-month="3">3</button>
+    <button class="monthBtn" data-month="4">4</button>
+    <p id="questionMessage"></p>
+</div>
+
+<!-- المرحلة 5: رسالة رومانسية -->
+
+<div id="loveMessagePage" style="display:none;">
+    <h2>رسالة خاصة</h2>
+    <p id="loveText">
+        بما انك وصلت هنا، اريد اعترف لك بشيء…<br>
+        أحبك جدًا وأشكرك لانك في حياتي.<br>
+        مع تحيات عمك الحواري 💖
+    </p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

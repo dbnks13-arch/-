@@ -1,0 +1,73 @@
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background: linear-gradient(to right, #ffe0e0, #ffc0c0);
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+}
+
+button {
+padding: 10px 20px;
+font-size: 18px;
+margin: 5px;
+cursor: pointer;
+border-radius: 8px;
+background-color: #ff6f61;
+color: white;
+border: none;
+transition: background-color 0.3s ease;
+}
+
+button:hover {
+background-color: #ff3b2f;
+}
+
+input[type="text"] {
+padding: 10px;
+font-size: 16px;
+margin: 10px 0;
+border-radius: 6px;
+border: 1px solid #ccc;
+}
+
+/* قلوب في الزوايا */
+.heart {
+position: fixed;
+font-size: 24px;
+font-weight: bold;
+color: red;
+z-index: 1000;
+}
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+/* فقاعات الحب */
+.bubble {
+position: absolute;
+font-size: 20px;
+color: pink;
+animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+0% { transform: translateY(100vh); opacity: 1; }
+100% { transform: translateY(-50px); opacity: 0; }
+}
+
+/* لعبة السيارات */
+#road {
+width: 300px;
+height: 50px;
+margin: 20px auto;
+border: 2px solid #333;
+position: relative;
+background: #eee;
+}
+#car {
+position: absolute;
+left: 0;
+top: 0;
+}
